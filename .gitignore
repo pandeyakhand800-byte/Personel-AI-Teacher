@@ -1,0 +1,27 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Temporary audio / Gradio files
+*.wav
+*.mp3
+*.ogg
+temp_audio/
+gradio_cached_examples/
+.gradio/
+
+# Environment / local config files
+.env
+.env.local
+
+# IDE & OS files
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini

@@ -1,0 +1,7 @@
+# Python 3.11 dependencies for Personal AI Teacher (Version 1)
+# All inference runs locally on your Windows PC.
+
+gradio>=4.44.0,<6.0.0
+faster-whisper>=1.0.3,<2.0.0
+pyttsx3>=2.91,<3.0.0
+requests>=2.31.0,<3.0.0
